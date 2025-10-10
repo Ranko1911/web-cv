@@ -142,8 +142,9 @@ nav ul li a:hover {
 
 .project-card {
   background-color: #1a1a1a;
-  padding: 25px;
-  width: 280px;
+  padding: 35px;       /* más espacio interno */
+  width: 350px;         /* más ancho */
+  min-height: 300px;    /* opcional, asegura que todas tengan altura similar */
   border-radius: 10px;
   transition: transform 0.3s, box-shadow 0.3s;
   box-shadow: 0 4px 15px rgba(0,0,0,0.3);
