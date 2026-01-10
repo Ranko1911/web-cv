@@ -244,11 +244,58 @@ nav ul li a:hover {
 }
 
 /* Contacto */
+.contact-card {
+  background: #1e293b;
+  /* Slate 800 */
+  border: 1px solid #334155;
+  /* Slate 700 */
+  padding: 40px;
+  border-radius: 20px;
+  max-width: 600px;
+  margin: 0 auto;
+  text-align: center;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.2);
+}
+
+.contact-card p {
+  color: #cbd5e1;
+  font-size: 1.1rem;
+  margin-bottom: 20px;
+}
+
+.btn-email {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  padding: 12px 30px;
+  background: linear-gradient(135deg, #38bdf8, #2563eb);
+  color: #fff;
+  font-weight: 600;
+  border-radius: 50px;
+  text-decoration: none;
+  font-size: 1.1rem;
+  margin-bottom: 30px;
+  transition: all 0.3s ease;
+  box-shadow: 0 4px 15px rgba(56, 189, 248, 0.3);
+}
+
+.btn-email:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 6px 20px rgba(56, 189, 248, 0.5);
+  color: #fff;
+}
+
+.social-links-container p {
+  font-size: 0.95rem;
+  color: #94a3b8;
+  margin-bottom: 15px;
+}
+
 .socials {
   list-style: none;
   display: flex;
   justify-content: center;
-  gap: 20px;
+  gap: 25px;
   margin-top: 10px;
 }
 
