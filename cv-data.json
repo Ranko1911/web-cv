@@ -98,6 +98,13 @@
       "repoUrl": "https://github.com/Ranko1911/gta-routine"
     },
     {
+      "title": "FlowNexion Leads",
+      "description": "Sistema de inteligencia comercial B2B que detecta oportunidades de venta en tiempo real mediante el análisis de fuentes públicas (BORME, licitaciones, prensa) e Inteligencia Artificial (Groq/Llama-3.3) para generar leads cualificados.",
+      "tech": ["Python", "Flask", "React", "Groq AI", "Supabase", "Tailwind CSS"],
+      "demoUrl": "",
+      "repoUrl": "https://github.com/Ranko1911/Leads"
+    },
+    {
       "title": "Repo Central",
       "description": "Script de utilidades en PowerShell diseñado para la automatización y gestión de múltiples repositorios Git. Facilita la limpieza, organización y mantenimiento de submódulos en proyectos complejos.",
       "tech": ["PowerShell", "Git", "Automation"],
