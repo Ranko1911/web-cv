@@ -1,0 +1,18 @@
+{
+  "name": "web-cv",
+  "version": "1.0.0",
+  "description": "Portfolio y CV profesional de Ancor González Carballo",
+  "main": "manage-cv.js",
+  "scripts": {
+    "start": "node manage-cv.js",
+    "build": "node manage-cv.js build"
+  },
+  "keywords": [
+    "portfolio",
+    "cv",
+    "developer",
+    "web"
+  ],
+  "author": "Ancor González Carballo",
+  "license": "MIT"
+}

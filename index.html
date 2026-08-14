@@ -4,22 +4,39 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>CV Ancor González Carballo</title>
+  <title>Ancor González Carballo | Ingeniero Informático | Desarrollador Web | Máster en IA</title>
+  <meta name="description" content="Portfolio profesional de Ancor González Carballo, Ingeniero Informático | Desarrollador Web | Máster en IA.">
+  <meta name="keywords" content="Ancor González, Ingeniero Informatico, Desarrollador Web, IA, Node.js, Angular, Python, Unity, Portfolio, CV">
+  <meta name="author" content="Ancor González Carballo">
+
+  <!-- Open Graph / LinkedIn / Facebook -->
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Ancor González Carballo | Ingeniero Informático">
+  <meta property="og:description" content="Ingeniero Informático | Desarrollador Web | Máster en IA. Explora mis proyectos en IA, web y videojuegos.">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="preconnect" href="https://cdnjs.cloudflare.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700&family=Roboto:wght@400;500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
   <link rel="stylesheet" href="styles.css">
-  <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&display=swap" rel="stylesheet">
-  <script src="https://kit.fontawesome.com/a076d05399.js" crossorigin="anonymous"></script>
 </head>
 
 <body>
   <!-- Navbar -->
-  <header>
-    <nav>
-      <ul>
-        <li><a href="#inicio">Inicio</a></li>
-        <li><a href="#sobre-mi">Sobre mí</a></li>
-        <li><a href="#estudios">Estudios</a></li>
-        <li><a href="#proyectos">Proyectos</a></li>
-        <li><a href="#contacto">Contacto</a></li>
+  <header id="header">
+    <nav class="nav-container">
+      <a href="#inicio" class="nav-logo">AG.</a>
+      <button id="menu-toggle" class="menu-toggle" aria-label="Abrir menú de navegación">
+        <i class="fas fa-bars"></i>
+      </button>
+      <ul id="nav-links" class="nav-links">
+        <li><a href="#inicio" class="nav-link active">Inicio</a></li>
+        <li><a href="#sobre-mi" class="nav-link">Sobre mí</a></li>
+        <li><a href="#estudios" class="nav-link">Estudios</a></li>
+        <li><a href="#habilidades" class="nav-link">Habilidades</a></li>
+        <li><a href="#proyectos" class="nav-link">Proyectos</a></li>
+        <li><a href="#contacto" class="nav-link">Contacto</a></li>
       </ul>
     </nav>
   </header>
@@ -27,116 +44,251 @@
   <main>
     <!-- Hero -->
     <section id="inicio" class="hero">
-      <h1>Hola, soy <span class="highlight">Ancor González Carballo</span></h1>
-      <p>Ingeniero Informático | Desarrollador Web</p>
-      <div class="hero-buttons">
-        <a href="#contacto" class="btn">Contáctame</a>
-        <!-- <a href="cv.pdf" class="btn btn-outline" download>Descargar CV</a> -->
+      <div class="hero-content">
+        <span class="hero-subtitle">Bienvenido a mi portfolio</span>
+        <h1>Hola, soy <span class="highlight">Ancor González</span></h1>
+        <p class="hero-tagline">Ingeniero Informático | Desarrollador Web | Máster en IA</p>
+        <div class="hero-buttons">
+          <a href="#contacto" class="btn"><i class="fas fa-paper-plane"></i> Contáctame</a>
+          <a href="#proyectos" class="btn btn-outline"><i class="fas fa-code"></i> Ver Proyectos</a>
+        </div>
       </div>
     </section>
 
     <!-- Sobre mí -->
     <section id="sobre-mi" class="section">
       <h2>Sobre mí</h2>
-      <p>Soy un apasionado de la tecnología y el desarrollo web. Me gusta crear soluciones elegantes y eficientes,
-        siempre
-        aprendiendo nuevas herramientas y frameworks.</p>
+      <div class="about-card">
+        <p>Soy un apasionado de la tecnología, el desarrollo software y el análisis de datos. Graduado en Ingeniería Informática y actualmente cursando el Máster en Inteligencia Artificial. Me especializo en crear soluciones web elegantes, eficientes e intuitivas, combinando sólidos conocimientos de arquitectura backend y frontend con las últimas innovaciones en IA y procesamiento de datos.</p>
+      </div>
     </section>
 
     <!-- Estudios -->
     <section id="estudios" class="section">
-      <h2>Estudios</h2>
-      <ul class="timeline">
-        <li>
-          <span class="year">2025-Actualidad</span>
-          <p>Máster en IA ( Especialidad en Tratamiento de Datos) - Unir, La Rioja</p>
-        </li>
-        <li>
-          <span class="year">2019-2025</span>
-          <p>Grado en Ingeniería Informática - Universidad de la Laguna</p>
-        </li>
-        <li>
-          <span class="year">2022</span>
-          <p>Certificación en desarrollo de Videojuegos 2D Unity - Universidad de la Laguna</p>
-        </li>
-        <li>
-          <span class="year">2023</span>
-          <p>Certificación en desarrollo de Videojuegos 3D Unity - Universidad de la Laguna</p>
-        </li>
-      </ul>
+      <h2>Estudios y Certificaciones</h2>
+      <div class="timeline">
+        <div class="timeline-item">
+          <div class="timeline-dot"><i class="fas fa-brain"></i></div>
+          <div class="timeline-content">
+            <span class="year">2025 - Actualidad</span>
+            <h3>Máster en Inteligencia Artificial</h3>
+            <p class="institution">UNIR (Universidad Internacional de La Rioja)</p>
+            <p class="details">Especialidad en Tratamiento y Análisis de Datos.</p>
+          </div>
+        </div>
+        <div class="timeline-item">
+          <div class="timeline-dot"><i class="fas fa-graduation-cap"></i></div>
+          <div class="timeline-content">
+            <span class="year">2019 - 2025</span>
+            <h3>Grado en Ingeniería Informática</h3>
+            <p class="institution">Universidad de La Laguna (ULL)</p>
+            <p class="details">Formación integral en desarrollo de software, algoritmos, bases de datos y sistemas.</p>
+          </div>
+        </div>
+        <div class="timeline-item">
+          <div class="timeline-dot"><i class="fas fa-gamepad"></i></div>
+          <div class="timeline-content">
+            <span class="year">2023</span>
+            <h3>Certificación en Desarrollo de Videojuegos 3D Unity</h3>
+            <p class="institution">Universidad de La Laguna (ULL)</p>
+            
+          </div>
+        </div>
+        <div class="timeline-item">
+          <div class="timeline-dot"><i class="fas fa-cube"></i></div>
+          <div class="timeline-content">
+            <span class="year">2022</span>
+            <h3>Certificación en Desarrollo de Videojuegos 2D Unity</h3>
+            <p class="institution">Universidad de La Laguna (ULL)</p>
+            
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Habilidades -->
+    <section id="habilidades" class="section">
+      <h2>Habilidades Técnicas</h2>
+      <div class="skills-grid">
+        <div class="skill-card">
+          <div class="skill-header">
+            <i class="fas fa-layer-group"></i>
+            <h3>Desarrollo Web &amp; Backend</h3>
+          </div>
+          <div class="skill-tags">
+            <span class="tag">JavaScript (ES6+)</span>
+            <span class="tag">Node.js</span>
+            <span class="tag">Angular</span>
+            <span class="tag">MongoDB</span>
+            <span class="tag">HTML5 / CSS3</span>
+            <span class="tag">REST APIs</span>
+          </div>
+        </div>
+        <div class="skill-card">
+          <div class="skill-header">
+            <i class="fas fa-robot"></i>
+            <h3>Inteligencia Artificial &amp; Datos</h3>
+          </div>
+          <div class="skill-tags">
+            <span class="tag">Python</span>
+            <span class="tag">Tratamiento de Datos</span>
+            <span class="tag">Machine Learning</span>
+            <span class="tag">Análisis Estadístico</span>
+          </div>
+        </div>
+        <div class="skill-card">
+          <div class="skill-header">
+            <i class="fas fa-tools"></i>
+            <h3>Videojuegos &amp; Herramientas</h3>
+          </div>
+          <div class="skill-tags">
+            <span class="tag">Unity 2D / 3D</span>
+            <span class="tag">C#</span>
+            <span class="tag">Git / GitHub</span>
+            <span class="tag">PowerShell</span>
+            <span class="tag">Linux / Terminal</span>
+          </div>
+        </div>
+      </div>
     </section>
 
     <!-- Proyectos -->
     <section id="proyectos" class="section">
-      <h2>Proyectos</h2>
+      <h2>Proyectos Destacados</h2>
       <div class="projects-container">
         <div class="project-card">
-          <h3>TFG - Portal Virtual</h3>
-          <p>
-            Plataforma web para la gestión y visualización de centros educativos, culturales y deportivos en las Islas
-            Canarias. Combina un backend en Node.js/MongoDB con un frontend en Angular, ofreciendo mapas interactivos y
-            autenticación segura.
-          </p>
-          <a href="https://tfg-front-chi.vercel.app/" target="_blank">Ver proyecto <i
-              class="fas fa-external-link-alt"></i></a>
+          <div class="project-header">
+            <h3>DnD Builds</h3>
+            <p>Compendio de personajes y builds optimizadas para D&amp;D 5e y 2024 (5.5e), analizadas por el Archivero del Multiverso. Incluye rankings de rendimiento, cálculo de DPR/EHP y herramientas de comparación.</p>
+          </div>
+          <div class="project-meta">
+            <div class="project-tech">
+              <span class="tech-tag">Astro</span>
+              <span class="tech-tag">TypeScript</span>
+              <span class="tech-tag">HTML5/CSS3</span>
+            </div>
+            <div class="project-links">
+              <a href="https://ranko1911.github.io/DnD-Builds/" target="_blank" rel="noopener" class="btn-project">
+                <i class="fas fa-external-link-alt"></i> Demo Web
+              </a>
+              <a href="https://github.com/Ranko1911/DnD-Builds" target="_blank" rel="noopener" class="btn-project btn-github">
+                <i class="fab fa-github"></i> Código
+              </a>
+            </div>
+          </div>
         </div>
         <div class="project-card">
-          <h3>GTA Routine</h3>
-          <p>
-            Herramienta web optimizada para jugadores de GTA Online. Permite realizar un seguimiento de rutinas diarias
-            y actividades grupales para maximizar ganancias, con una interfaz clara y funcional.
-          </p>
-          <a href="https://ranko1911.github.io/gta-routine/" target="_blank">Ver proyecto <i
-              class="fas fa-external-link-alt"></i></a>
+          <div class="project-header">
+            <h3>TFG - Portal Virtual</h3>
+            <p>Plataforma web para la gestión y visualización de centros educativos, culturales y deportivos en las Islas Canarias. Combina un backend en Node.js/MongoDB con frontend en Angular, ofreciendo mapas interactivos y autenticación segura.</p>
+          </div>
+          <div class="project-meta">
+            <div class="project-tech">
+              <span class="tech-tag">Angular</span>
+              <span class="tech-tag">Node.js</span>
+              <span class="tech-tag">MongoDB</span>
+            </div>
+            <div class="project-links">
+              <a href="https://tfg-front-chi.vercel.app/" target="_blank" rel="noopener" class="btn-project">
+                <i class="fas fa-external-link-alt"></i> Demo Web
+              </a>
+              <a href="https://github.com/Ranko1911/TFG-Front" target="_blank" rel="noopener" class="btn-project btn-github">
+                <i class="fab fa-github"></i> Código
+              </a>
+            </div>
+          </div>
         </div>
         <div class="project-card">
-          <h3>Repo Central</h3>
-          <p>
-            Script de utilidades en PowerShell diseñado para la automatización y gestión de múltiples repositorios Git.
-            Facilita la limpieza, organización y mantenimiento de submódulos en proyectos complejos.
-          </p>
-          <a href="https://github.com/Ranko1911/repo-central" target="_blank">Ver repositorio <i
-              class="fab fa-github"></i></a>
+          <div class="project-header">
+            <h3>GTA Routine</h3>
+            <p>Herramienta web optimizada para jugadores de GTA Online. Permite realizar un seguimiento de rutinas diarias y actividades grupales para maximizar ganancias, con una interfaz clara y funcional.</p>
+          </div>
+          <div class="project-meta">
+            <div class="project-tech">
+              <span class="tech-tag">JavaScript</span>
+              <span class="tech-tag">HTML5</span>
+              <span class="tech-tag">CSS3</span>
+            </div>
+            <div class="project-links">
+              <a href="https://ranko1911.github.io/gta-routine/" target="_blank" rel="noopener" class="btn-project">
+                <i class="fas fa-external-link-alt"></i> Demo Web
+              </a>
+              <a href="https://github.com/Ranko1911/gta-routine" target="_blank" rel="noopener" class="btn-project btn-github">
+                <i class="fab fa-github"></i> Código
+              </a>
+            </div>
+          </div>
         </div>
         <div class="project-card">
-          <h3>Rolling and Falling</h3>
-          <p>
-            Sitio web inmersivo para campañas de rol (D&D). Incluye gestión de grupos de aventureros, lore detallado de
-            'Terranova' y herramientas para el seguimiento de sesiones y personajes.
-          </p>
-          <a href="https://ranko1911.github.io/Rolling-and-Falling/" target="_blank">Ver proyecto <i
-              class="fas fa-external-link-alt"></i></a>
+          <div class="project-header">
+            <h3>Repo Central</h3>
+            <p>Script de utilidades en PowerShell diseñado para la automatización y gestión de múltiples repositorios Git. Facilita la limpieza, organización y mantenimiento de submódulos en proyectos complejos.</p>
+          </div>
+          <div class="project-meta">
+            <div class="project-tech">
+              <span class="tech-tag">PowerShell</span>
+              <span class="tech-tag">Git</span>
+              <span class="tech-tag">Automation</span>
+            </div>
+            <div class="project-links">
+              <a href="https://github.com/Ranko1911/repo-central" target="_blank" rel="noopener" class="btn-project btn-github">
+                <i class="fab fa-github"></i> Repositorio
+              </a>
+            </div>
+          </div>
         </div>
-
-        <!-- PLANTILLA PARA NUEVO PROYECTO (Copiar y Pegar) -->
-        <!--
         <div class="project-card">
-          <h3>Título del Proyecto</h3>
-          <p>
-            Descripción del proyecto.
-          </p>
-          <a href="ENLACE_A_GITHUB_PAGES" target="_blank">Ver proyecto <i class="fas fa-external-link-alt"></i></a>
+          <div class="project-header">
+            <h3>Rolling and Falling</h3>
+            <p>Sitio web inmersivo para campañas de rol (D&amp;D). Incluye gestión de grupos de aventureros, lore detallado de 'Terranova' y herramientas para el seguimiento de sesiones y personajes.</p>
+          </div>
+          <div class="project-meta">
+            <div class="project-tech">
+              <span class="tech-tag">HTML5</span>
+              <span class="tech-tag">CSS3</span>
+              <span class="tech-tag">JavaScript</span>
+            </div>
+            <div class="project-links">
+              <a href="https://ranko1911.github.io/Rolling-and-Falling/" target="_blank" rel="noopener" class="btn-project">
+                <i class="fas fa-external-link-alt"></i> Demo Web
+              </a>
+              <a href="https://github.com/Ranko1911/Rolling-and-Falling" target="_blank" rel="noopener" class="btn-project btn-github">
+                <i class="fab fa-github"></i> Código
+              </a>
+            </div>
+          </div>
         </div>
-        -->
-
       </div>
     </section>
 
     <!-- Contacto -->
-    <!-- Contacto -->
     <section id="contacto" class="section">
       <h2>Contacto</h2>
       <div class="contact-card">
-        <p>¿Tienes un proyecto en mente o quieres saber más sobre mi trabajo?</p>
-        <a href="mailto:ancorgc01@gmail.com" class="btn-email">
-          <i class="fas fa-envelope"></i> ancorgc01@gmail.com
-        </a>
+        <p>¿Tienes un proyecto en mente o te gustaría colaborar conmigo?</p>
+        
+        <div class="email-wrapper">
+          <a href="mailto:ancorgc01@gmail.com" class="btn-email">
+            <i class="fas fa-envelope"></i> ancorgc01@gmail.com
+          </a>
+          <button id="copy-email-btn" class="btn-copy" title="Copiar correo al portapapeles" aria-label="Copiar correo electrónico">
+            <i class="fas fa-copy"></i> <span id="copy-text">Copiar</span>
+          </button>
+        </div>
+
         <div class="social-links-container">
-          <p>O sígueme en mis redes:</p>
+          <p>O conecta conmigo en mis redes:</p>
           <ul class="socials">
-            <li><a href="https://www.linkedin.com/in/ancor-gonzalez-carballo/" target="_blank"><i
-                  class="fab fa-linkedin"></i> LinkedIn</a></li>
-            <li><a href="https://github.com/Ranko1911" target="_blank"><i class="fab fa-github"></i> GitHub</a></li>
+            <li>
+              <a href="https://www.linkedin.com/in/ancor-gonzalez-carballo/" target="_blank" rel="noopener">
+                <i class="fab fa-linkedin"></i> LinkedIn
+              </a>
+            </li>
+            <li>
+              <a href="https://github.com/Ranko1911" target="_blank" rel="noopener">
+                <i class="fab fa-github"></i> GitHub
+              </a>
+            </li>
           </ul>
         </div>
       </div>
@@ -144,8 +296,10 @@
   </main>
 
   <footer>
-    <p>&copy; 2025 Ancor González Carballo. Todos los derechos reservados.</p>
+    <p>&copy; 2026 Ancor González Carballo. Desarrollado con dedicación.</p>
   </footer>
+
+  <script src="scripts.js"></script>
 </body>
 
 </html>

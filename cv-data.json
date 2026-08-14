@@ -1,0 +1,115 @@
+{
+  "personal": {
+    "name": "Ancor González",
+    "fullName": "Ancor González Carballo",
+    "logo": "AG.",
+    "title": "Ingeniero Informático | Desarrollador Web | Máster en IA",
+    "subtitle": "Bienvenido a mi portfolio",
+    "bio": "Soy un apasionado de la tecnología, el desarrollo software y el análisis de datos. Graduado en Ingeniería Informática y actualmente cursando el Máster en Inteligencia Artificial. Me especializo en crear soluciones web elegantes, eficientes e intuitivas, combinando sólidos conocimientos de arquitectura backend y frontend con las últimas innovaciones en IA y procesamiento de datos.",
+    "email": "ancorgc01@gmail.com",
+    "linkedin": "https://www.linkedin.com/in/ancor-gonzalez-carballo/",
+    "github": "https://github.com/Ranko1911"
+  },
+  "studies": [
+    {
+      "year": "2025 - Actualidad",
+      "title": "Máster en Inteligencia Artificial",
+      "institution": "UNIR (Universidad Internacional de La Rioja)",
+      "details": "Especialidad en Tratamiento y Análisis de Datos.",
+      "icon": "fas fa-brain"
+    },
+    {
+      "year": "2019 - 2025",
+      "title": "Grado en Ingeniería Informática",
+      "institution": "Universidad de La Laguna (ULL)",
+      "details": "Formación integral en desarrollo de software, algoritmos, bases de datos y sistemas.",
+      "icon": "fas fa-graduation-cap"
+    },
+    {
+      "year": "2023",
+      "title": "Certificación en Desarrollo de Videojuegos 3D Unity",
+      "institution": "Universidad de La Laguna (ULL)",
+      "details": "",
+      "icon": "fas fa-gamepad"
+    },
+    {
+      "year": "2022",
+      "title": "Certificación en Desarrollo de Videojuegos 2D Unity",
+      "institution": "Universidad de La Laguna (ULL)",
+      "details": "",
+      "icon": "fas fa-cube"
+    }
+  ],
+  "skills": [
+    {
+      "category": "Desarrollo Web & Backend",
+      "icon": "fas fa-layer-group",
+      "tags": [
+        "JavaScript (ES6+)",
+        "Node.js",
+        "Angular",
+        "MongoDB",
+        "HTML5 / CSS3",
+        "REST APIs"
+      ]
+    },
+    {
+      "category": "Inteligencia Artificial & Datos",
+      "icon": "fas fa-robot",
+      "tags": [
+        "Python",
+        "Tratamiento de Datos",
+        "Machine Learning",
+        "Análisis Estadístico"
+      ]
+    },
+    {
+      "category": "Videojuegos & Herramientas",
+      "icon": "fas fa-tools",
+      "tags": [
+        "Unity 2D / 3D",
+        "C#",
+        "Git / GitHub",
+        "PowerShell",
+        "Linux / Terminal"
+      ]
+    }
+  ],
+  "projects": [
+    {
+      "title": "DnD Builds",
+      "description": "Compendio de personajes y builds optimizadas para D&D 5e y 2024 (5.5e), analizadas por el Archivero del Multiverso. Incluye rankings de rendimiento, cálculo de DPR/EHP y herramientas de comparación.",
+      "tech": ["Astro", "TypeScript", "HTML5/CSS3"],
+      "demoUrl": "https://ranko1911.github.io/DnD-Builds/",
+      "repoUrl": "https://github.com/Ranko1911/DnD-Builds"
+    },
+    {
+      "title": "TFG - Portal Virtual",
+      "description": "Plataforma web para la gestión y visualización de centros educativos, culturales y deportivos en las Islas Canarias. Combina un backend en Node.js/MongoDB con frontend en Angular, ofreciendo mapas interactivos y autenticación segura.",
+      "tech": ["Angular", "Node.js", "MongoDB"],
+      "demoUrl": "https://tfg-front-chi.vercel.app/",
+      "repoUrl": "https://github.com/Ranko1911/TFG-Front"
+    },
+    {
+      "title": "GTA Routine",
+      "description": "Herramienta web optimizada para jugadores de GTA Online. Permite realizar un seguimiento de rutinas diarias y actividades grupales para maximizar ganancias, con una interfaz clara y funcional.",
+      "tech": ["JavaScript", "HTML5", "CSS3"],
+      "demoUrl": "https://ranko1911.github.io/gta-routine/",
+      "repoUrl": "https://github.com/Ranko1911/gta-routine"
+    },
+    {
+      "title": "Repo Central",
+      "description": "Script de utilidades en PowerShell diseñado para la automatización y gestión de múltiples repositorios Git. Facilita la limpieza, organización y mantenimiento de submódulos en proyectos complejos.",
+      "tech": ["PowerShell", "Git", "Automation"],
+      "demoUrl": "",
+      "repoUrl": "https://github.com/Ranko1911/repo-central"
+    },
+    {
+      "title": "Rolling and Falling",
+      "description": "Sitio web inmersivo para campañas de rol (D&D). Incluye gestión de grupos de aventureros, lore detallado de 'Terranova' y herramientas para el seguimiento de sesiones y personajes.",
+      "tech": ["HTML5", "CSS3", "JavaScript"],
+      "demoUrl": "https://ranko1911.github.io/Rolling-and-Falling/",
+      "repoUrl": "https://github.com/Ranko1911/Rolling-and-Falling"
+    }
+  ]
+}
