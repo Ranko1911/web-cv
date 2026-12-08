@@ -3,26 +3,66 @@
     "name": "Ancor González",
     "fullName": "Ancor González Carballo",
     "logo": "AG.",
-    "title": "Ingeniero Informático | Desarrollador Web | Máster en IA",
-    "subtitle": "Bienvenido a mi portfolio",
-    "bio": "Soy un apasionado de la tecnología, el desarrollo software y el análisis de datos. Graduado en Ingeniería Informática y actualmente cursando el Máster en Inteligencia Artificial. Me especializo en crear soluciones web elegantes, eficientes e intuitivas, combinando sólidos conocimientos de arquitectura backend y frontend con las últimas innovaciones en IA y procesamiento de datos.",
+    "title": "Ingeniero Informático | Desarrollador Full-Stack | Máster en Inteligencia Artificial",
+    "subtitle": "Portfolio profesional",
+    "bio": "Soy Ingeniero Informático y Máster Universitario en Inteligencia Artificial. Me apasiona el desarrollo de software, la IA aplicada y el análisis de datos, y me especializo en construir productos digitales de extremo a extremo: frontend, backend, modelos y despliegue. Combino stacks modernos (TypeScript, Node.js, Angular, Next.js, Python, FastAPI y .NET) con IA generativa y NLP (LLMs locales, RAG, extracción de entidades y priorización asistida). En mi Trabajo Fin de Máster diseñé un motor de priorización de incidentes para emergencias con NLP y LLM local, y en DocuExtract AI un producto micro-SaaS B2B de extracción documental con visión por computador.",
     "email": "ancorgc01@gmail.com",
+    "phone": "",
+    "location": "Tenerife, Canarias (España)",
     "linkedin": "https://www.linkedin.com/in/ancor-gonzalez-carballo/",
     "github": "https://github.com/Ranko1911"
   },
+  "cv": {
+    "headline": "Ingeniero Informático · Desarrollador Full-Stack · Máster en Inteligencia Artificial",
+    "summary": "Ingeniero Informático y Máster Universitario en Inteligencia Artificial, con especialización en PLN, IA generativa y sistemas RAG. Construyo productos de software de extremo a extremo (frontend, backend, modelos y despliegue) con Python, TypeScript, Node.js, .NET y SQL. En 2026 desarrollé un micro-SaaS B2B de extracción documental con IA multimodal para lotes de +1.800 páginas.",
+    "highlights": [
+      "Motor de priorización de incidentes con LLM local y RAG normativo (TFM de Máster, UNIR): responsable de la capa NLP y de la consola de operador.",
+      "DocuExtract AI: extracción documental con IA multimodal y lotes de más de 1.800 páginas, con monetización y cumplimiento RGPD / EU AI Act.",
+      "FlowNexion Leads: detección de oportunidades B2B en tiempo real con LLM, pipeline de seis etapas y despliegue en producción.",
+      "Producto y herramientas propias en Python y .NET: instalador corporativo para Windows y auditor web de diez dimensiones."
+    ],
+    "softSkills": [
+      "Ownership de extremo a extremo (diseño, implementación, pruebas y despliegue)",
+      "Diseño de sistemas y arquitectura por capas",
+      "Calidad de código: tests automatizados, CI con GitHub Actions y análisis estático",
+      "Comunicación técnica y documentación de producto",
+      "Trabajo en equipo y ownership compartido en proyectos grupales"
+    ],
+    "languages": [
+      {
+        "name": "Español",
+        "level": "Nativo"
+      },
+      {
+        "name": "Inglés",
+        "level": "B1 (intermedio)"
+      }
+    ],
+    "otherProjects": "Web Auditor Pro: auditoría técnica de webs con motor híbrido sobre diez dimensiones (OWASP, Core Web Vitals, SEO, WCAG 2.2 AA, RGPD) e informes exportables a JSON, CSV, Markdown y SARIF. Planificación automática con PDDL (dominio de rovers de ICAPS 2006 con Fast Downward). Repo Central (automatización de repositorios Git con PowerShell)."
+  },
   "studies": [
     {
-      "year": "2025 - Actualidad",
-      "title": "Máster en Inteligencia Artificial",
+      "year": "2025 - 2026",
+      "title": "Máster Universitario en Inteligencia Artificial",
       "institution": "UNIR (Universidad Internacional de La Rioja)",
-      "details": "Especialidad en Tratamiento y Análisis de Datos.",
+      "details": "Especialidad en Tratamiento y Análisis de Datos. Plan: PLN, agentes autónomos, planificación automática, visión artificial y aprendizaje profundo.",
+      "cvDetails": "Especialidad en Tratamiento y Análisis de Datos: PLN, agentes autónomos, planificación automática, visión artificial y aprendizaje profundo.",
       "icon": "fas fa-brain"
+    },
+    {
+      "year": "2026",
+      "title": "Trabajo Fin de Máster (TFM): Motor de priorización de incidentes",
+      "institution": "UNIR (proyecto grupal, grupo 188)",
+      "details": "Motor que extrae señales del texto de un incidente, las puntúa con un motor de reglas (RuleFit) y valida la priorización con un LLM local (Llama 3.1 vía Ollama) y RAG sobre normativa, manteniendo al operador humano en el bucle. Responsable de la capa NLP (extractor determinista de señales, contrato de features y tests de latencia y anti-fuga) y de la consola de operador en Streamlit.",
+      "cvHide": true,
+      "icon": "fas fa-project-diagram"
     },
     {
       "year": "2019 - 2025",
       "title": "Grado en Ingeniería Informática",
       "institution": "Universidad de La Laguna (ULL)",
-      "details": "Formación integral en desarrollo de software, algoritmos, bases de datos y sistemas.",
+      "details": "Formación integral en desarrollo de software, algoritmos, bases de datos y sistemas. TFG: plataforma web de gestión y visualización de centros educativos, culturales y deportivos con mapas interactivos.",
+      "cvDetails": "Formación integral en desarrollo de software, algoritmos, bases de datos y sistemas. TFG: plataforma web de gestión de centros educativos, culturales y deportivos con mapas interactivos.",
       "icon": "fas fa-graduation-cap"
     },
     {
@@ -42,67 +82,153 @@
   ],
   "skills": [
     {
-      "category": "Desarrollo Web & Backend",
-      "icon": "fas fa-layer-group",
-      "tags": [
-        "JavaScript (ES6+)",
-        "Node.js",
-        "Angular",
-        "MongoDB",
-        "HTML5 / CSS3",
-        "REST APIs"
-      ]
-    },
-    {
-      "category": "Inteligencia Artificial & Datos",
-      "icon": "fas fa-robot",
+      "category": "IA, NLP & Datos",
+      "icon": "fas fa-brain",
       "tags": [
         "Python",
+        "FastAPI",
+        "Flask",
+        "LLMs locales (Ollama)",
+        "RAG",
+        "NLP / extracción de entidades",
+        "Machine Learning (RuleFit)",
         "Tratamiento de Datos",
-        "Machine Learning",
         "Análisis Estadístico"
       ]
     },
     {
-      "category": "Videojuegos & Herramientas",
-      "icon": "fas fa-tools",
+      "category": "Desarrollo Web & Backend",
+      "icon": "fas fa-layer-group",
+      "tags": [
+        "JavaScript (ES6+)",
+        "TypeScript",
+        "Node.js",
+        "Express",
+        "Angular",
+        "Next.js / React",
+        "HTML5 / CSS3",
+        "Tailwind CSS",
+        "REST APIs",
+        "MongoDB / Mongoose",
+        "PostgreSQL / Supabase"
+      ]
+    },
+    {
+      "category": "DevOps, Calidad & Herramientas",
+      "icon": "fas fa-terminal",
+      "tags": [
+        "Git / GitHub",
+        "GitHub Actions",
+        "Docker",
+        "pytest / ruff",
+        ".NET 8 / WinForms",
+        "PowerShell",
+        "Linux / Terminal",
+        "LaTeX"
+      ]
+    },
+    {
+      "category": "Videojuegos & Game Dev",
+      "icon": "fas fa-gamepad",
       "tags": [
         "Unity 2D / 3D",
         "C#",
-        "Git / GitHub",
-        "PowerShell",
-        "Linux / Terminal"
+        "HTML5 Canvas",
+        "Game Design"
       ]
     }
   ],
   "projects": [
     {
-      "title": "DnD Builds",
-      "description": "Compendio de personajes y builds optimizadas para D&D 5e y 2024 (5.5e), analizadas por el Archivero del Multiverso. Incluye rankings de rendimiento, cálculo de DPR/EHP y herramientas de comparación.",
-      "tech": ["Astro", "TypeScript", "HTML5/CSS3"],
-      "demoUrl": "https://ranko1911.github.io/DnD-Builds/",
-      "repoUrl": "https://github.com/Ranko1911/DnD-Builds"
+      "title": "TFM UNIR - Motor de priorización de incidentes (112 CyL)",
+      "featured": true,
+      "cvDate": "2025 - 2026",
+      "cvRole": "Desarrollador NLP / Full-Stack (equipo de 4)",
+      "cvBullets": [
+        "Diseñé e implementé la capa de NLP que extrae señales del texto de incidentes con un extractor determinista, contrato de features tipado con Pydantic y tests de latencia y anti-fuga.",
+        "Validé la priorización combinando un motor de reglas (RuleFit) con un LLM local (Llama 3.1 vía Ollama) y RAG sobre normativa, con el operador humano en el bucle.",
+        "Construí la consola de operador en Streamlit sobre FastAPI y publiqué el proyecto con CI y pruebas automatizadas."
+      ],
+      "description": "Trabajo Fin de Máster en equipo: sistema que extrae señales del texto de un incidente, las puntúa con un motor de reglas y valida la priorización con un LLM local (Llama 3.1 vía Ollama) y RAG sobre normativa, con flujo Human-in-the-Loop. Mi contribución: capa de NLP (extractor determinista de señales, contrato de features y tests de latencia y anti-fuga) y consola de operador en Streamlit sobre FastAPI.",
+      "tech": ["Python", "FastAPI", "Streamlit", "LLM Local (Ollama)", "RAG", "Pydantic", "pytest"],
+      "demoUrl": "",
+      "repoUrl": "https://github.com/tactical-mind/tfe_muia_unir_188"
     },
     {
-      "title": "TFG - Portal Virtual",
-      "description": "Plataforma web para la gestión y visualización de centros educativos, culturales y deportivos en las Islas Canarias. Combina un backend en Node.js/MongoDB con frontend en Angular, ofreciendo mapas interactivos y autenticación segura.",
-      "tech": ["Angular", "Node.js", "MongoDB"],
+      "title": "DocuExtract AI - Micro-SaaS B2B de extracción documental",
+      "featured": true,
+      "cvDate": "2026",
+      "cvRole": "Fundador y desarrollador full-stack",
+      "cvBullets": [
+        "Construí la plataforma que extrae datos estructurados de facturas, albaranes, presupuestos y recibos con IA multimodal (Gemini 2.0 Flash y GPT-4o) y OCR local de contingencia.",
+        "Implementé el procesamiento por lotes capaz de extraer más de 1.800 páginas de PDF por ejecución, con control de errores y reintentos.",
+        "Diseñé el modelo de negocio B2B: suscripción con Stripe, API para desarrolladores y auditoría de cumplimiento de RGPD y EU AI Act."
+      ],
+      "description": "Plataforma comercial que extrae datos estructurados de facturas, albaranes, presupuestos y recibos mediante IA multimodal (Gemini 2.0 Flash y GPT-4o) con motor OCR local de contingencia. Incluye procesamiento por lotes de PDFs de más de 1.800 páginas, suscripciones con Stripe, API para desarrolladores, captura de leads y auditoría de cumplimiento RGPD y EU AI Act.",
+      "tech": ["Next.js 16", "React 19", "TypeScript", "Tailwind CSS", "Gemini 2.0 Flash", "GPT-4o", "Supabase", "Stripe"],
+      "demoUrl": "",
+      "repoUrl": "https://github.com/Ranko1911/Micro-SaaS-B2B-DocuExtract-AI"
+    },
+    {
+      "title": "FlowNexion Leads - Sales Intelligence Engine",
+      "featured": true,
+      "cvDate": "2026",
+      "cvRole": "Desarrollador backend y datos",
+      "cvBullets": [
+        "Desarrollé el motor que detecta oportunidades de venta B2B en tiempo real a partir de señales públicas (BORME, licitaciones y prensa).",
+        "Califiqué cada lead con un LLM (Groq / Llama 3.3) y generé automáticamente el mensaje de apertura personalizado para cada oportunidad.",
+        "Implementé un pipeline de seis etapas con arquitectura por capas y CRM, y lo puse en producción con despliegue en Railway."
+      ],
+      "description": "Motor de inteligencia comercial B2B que detecta oportunidades de venta en tiempo real a partir de señales públicas (BORME, licitaciones y prensa), califica cada lead con un LLM (Groq / Llama 3.3) y genera el mensaje de apertura personalizado. Pipeline de seis etapas con arquitectura por capas (blueprints, servicios y repositorios), CRM, control de cuotas por usuario y despliegue en Railway.",
+      "tech": ["Python", "Flask", "React / Vite", "Tailwind CSS", "Groq / Llama 3.3", "Supabase", "Railway"],
+      "demoUrl": "",
+      "repoUrl": "https://github.com/Ranko1911/Leads"
+    },
+    {
+      "title": "Instalador corporativo para Windows",
+      "cvDate": "2025",
+      "cvRole": "Desarrollador .NET",
+      "cvBullets": [
+        "Diseñé una aplicación de escritorio tipo Ninite que despliega software en un equipo con un solo clic y perfiles por departamento.",
+        "Implementé instalación silenciosa multi-instalador (MSI, NSIS, Inno, WiX), autodetección de programas ya instalados y resolución de dependencias.",
+        "Añadí una CLI integrable con GPO, Intune o PDQ y publiqué la aplicación como un único ejecutable self-contained en .NET 8, con tests y CI."
+      ],
+      "description": "Aplicación de escritorio tipo Ninite que despliega software en un equipo en un clic, con perfiles por departamento, instalación silenciosa (MSI, NSIS, Inno, WiX), autodetección de programas ya instalados, resolución de dependencias y CLI para GPO, Intune o PDQ. GUI en WinForms y publicación self-contained en un único .exe, con tests automatizados y CI.",
+      "tech": [".NET 8", "C#", "WinForms", "PowerShell", "GitHub Actions"],
+      "demoUrl": "",
+      "repoUrl": "https://github.com/Ranko1911/instalador"
+    },
+    {
+      "title": "Web Auditor Pro",
+      "cvDate": "2026",
+      "cvRole": "Desarrollador backend",
+      "cvBullets": [],
+      "description": "Herramienta de auditoría técnica de webs con motor híbrido determinista que evalúa diez dimensiones (OWASP, Core Web Vitals, SEO, WCAG 2.2 AA, RGPD, responsive, red e infraestructura) y distingue hallazgos medidos de inferidos. Genera informes HTML autocontenidos con scorecard y hoja de ruta priorizada, exportables a JSON, CSV, Markdown y SARIF, con comparación entre auditorías y protección anti-SSRF.",
+      "tech": ["Python", "Flask", "OWASP", "WCAG 2.2", "SARIF", "pytest"],
+      "demoUrl": "",
+      "repoUrl": ""
+    },
+    {
+      "title": "TFG - Portal Virtual de Centros",
+      "cvDate": "2024 - 2025",
+      "cvRole": "Desarrollador full-stack (TFG de Grado)",
+      "cvBullets": [
+        "Desarrollé de principio a fin una plataforma web de gestión y visualización de centros educativos, culturales y deportivos de Canarias.",
+        "Implementé el backend REST en Node.js con MongoDB y el frontend en Angular con mapas interactivos (Leaflet), CRUD, favoritos y comentarios.",
+        "Añadí importación y exportación geoespacial en GeoJSON y publiqué la demo en Vercel."
+      ],
+      "cvHide": false,
+      "description": "Plataforma web (TFG de Grado) para la gestión y visualización de centros educativos, culturales y deportivos de Canarias: backend REST en Node.js y MongoDB, frontend Angular con mapas interactivos (Leaflet), formularios CRUD, favoritos, comentarios e importación y exportación de datos GeoJSON.",
+      "tech": ["Angular", "Node.js", "MongoDB", "Leaflet", "Bootstrap"],
       "demoUrl": "https://tfg-front-chi.vercel.app/",
       "repoUrl": "https://github.com/Ranko1911/TFG-Front"
     },
     {
-      "title": "GTA Routine",
-      "description": "Herramienta web optimizada para jugadores de GTA Online. Permite realizar un seguimiento de rutinas diarias y actividades grupales para maximizar ganancias, con una interfaz clara y funcional.",
-      "tech": ["JavaScript", "HTML5", "CSS3"],
-      "demoUrl": "https://ranko1911.github.io/gta-routine/",
-      "repoUrl": "https://github.com/Ranko1911/gta-routine"
-    },
-    {
-      "title": "FlowNexion Leads",
-      "description": "Sistema de inteligencia comercial B2B que detecta oportunidades de venta en tiempo real mediante el análisis de fuentes públicas (BORME, licitaciones, prensa) e Inteligencia Artificial (Groq/Llama-3.3) para generar leads cualificados.",
-      "tech": ["Python", "Flask", "React", "Groq AI", "Supabase", "Tailwind CSS"],
+      "title": "Planificación automática con PDDL (UNIR)",
+      "description": "Práctica de la asignatura de RPA: modelado y resolución automática de problemas de planificación en PDDL (dominio de rovers de ICAPS 2006) con un planificador solucionador SAT, análisis del coste y las métricas del plan, y ampliación del dominio con tipos de tracción, clases de camino y operador de remolque.",
+      "tech": ["PDDL", "Planificación Automática", "Fast Downward", "IA Aplicada"],
       "demoUrl": "",
-      "repoUrl": "https://github.com/Ranko1911/Leads"
+      "repoUrl": ""
     },
     {
       "title": "Repo Central",
@@ -110,13 +236,6 @@
       "tech": ["PowerShell", "Git", "Automation"],
       "demoUrl": "",
       "repoUrl": "https://github.com/Ranko1911/repo-central"
-    },
-    {
-      "title": "Rolling and Falling",
-      "description": "Sitio web inmersivo para campañas de rol (D&D). Incluye gestión de grupos de aventureros, lore detallado de 'Terranova' y herramientas para el seguimiento de sesiones y personajes.",
-      "tech": ["HTML5", "CSS3", "JavaScript"],
-      "demoUrl": "https://ranko1911.github.io/Rolling-and-Falling/",
-      "repoUrl": "https://github.com/Ranko1911/Rolling-and-Falling"
     }
   ]
 }

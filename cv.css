@@ -1,0 +1,348 @@
+/* ==========================================================================
+   Hoja de estilos del CV descargable (cv.html)
+   Objetivo: documento imprimible / PDF de texto seleccionable, una sola
+   columna, jerarquía tipográfica sobria y parseable por ATS.
+   ========================================================================== */
+
+:root {
+  --cv-text: #1a1d21;
+  --cv-muted: #4a5560;
+  --cv-accent: #1f4e79;
+  --cv-rule: #d3d9df;
+  --cv-font: Arial, Helvetica, 'Segoe UI', sans-serif;
+}
+
+*,
+*::before,
+*::after {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  -webkit-text-size-adjust: 100%;
+}
+
+body {
+  font-family: var(--cv-font);
+  font-size: 10.5pt;
+  line-height: 1.38;
+  color: var(--cv-text);
+  background: #eef1f4;
+  -webkit-font-smoothing: antialiased;
+}
+
+/* --------------------------------------------------------------------------
+   Barra de acciones (solo pantalla; se oculta al imprimir)
+   -------------------------------------------------------------------------- */
+
+.cv-toolbar {
+  position: sticky;
+  top: 0;
+  z-index: 10;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  align-items: center;
+  justify-content: center;
+  padding: 14px 18px;
+  background: #0f172a;
+  border-bottom: 1px solid #1e293b;
+}
+
+.cv-toolbar p {
+  width: 100%;
+  color: #cbd5e1;
+  font-size: 12.5px;
+  text-align: center;
+}
+
+.cv-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 9px 16px;
+  border: 1px solid transparent;
+  border-radius: 8px;
+  font-family: inherit;
+  font-size: 13px;
+  font-weight: 700;
+  text-decoration: none;
+  cursor: pointer;
+}
+
+.cv-btn-primary {
+  background: #2563eb;
+  color: #fff;
+}
+
+.cv-btn-primary:hover { background: #1d4ed8; }
+
+.cv-btn-ghost {
+  background: transparent;
+  border-color: #334155;
+  color: #e2e8f0;
+}
+
+.cv-btn-ghost:hover { background: #1e293b; }
+
+/* --------------------------------------------------------------------------
+   Hoja del documento
+   -------------------------------------------------------------------------- */
+
+.cv-sheet {
+  width: 210mm;
+  min-height: 297mm;
+  margin: 24px auto;
+  padding: 14mm 15mm;
+  background: #fff;
+  box-shadow: 0 8px 28px rgba(15, 23, 42, .16);
+}
+
+/* Encabezado: datos de contacto en el cuerpo (no en header/pie de página) */
+.cv-header {
+  padding-bottom: 8px;
+  border-bottom: 2px solid var(--cv-accent);
+}
+
+.cv-name {
+  font-size: 20pt;
+  font-weight: 700;
+  letter-spacing: .2px;
+  line-height: 1.15;
+}
+
+.cv-headline {
+  margin-top: 3px;
+  font-size: 11pt;
+  font-weight: 700;
+  color: var(--cv-accent);
+}
+
+.cv-contact {
+  margin-top: 6px;
+  font-size: 9.5pt;
+  color: var(--cv-muted);
+}
+
+.cv-contact span::after {
+  content: " | ";
+  color: var(--cv-rule);
+}
+
+.cv-contact span:last-child::after { content: ""; }
+
+.cv-contact a {
+  color: inherit;
+  text-decoration: none;
+}
+
+/* Secciones */
+.cv-section {
+  margin-top: 13px;
+}
+
+.cv-section-title {
+  margin-bottom: 6px;
+  padding-bottom: 3px;
+  border-bottom: 1px solid var(--cv-rule);
+  font-size: 10.5pt;
+  font-weight: 700;
+  letter-spacing: .8px;
+  text-transform: uppercase;
+  color: var(--cv-accent);
+}
+
+.cv-text { font-size: 10pt; }
+
+/* Viñetas */
+.cv-list {
+  margin: 0;
+  padding-left: 15px;
+  list-style: disc;
+}
+
+.cv-list li {
+  margin-bottom: 2.5px;
+  font-size: 10pt;
+}
+
+.cv-list li::marker { color: var(--cv-accent); }
+
+/* Viñetas compactas (logros destacados) */
+.cv-list-compact li {
+  margin-bottom: 1.5px;
+  font-size: 9.4pt;
+}
+
+/* Bloque de proyecto / experiencia */
+.cv-item { margin-bottom: 10px; }
+
+.cv-item:last-child { margin-bottom: 0; }
+
+.cv-item-head {
+  display: flex;
+  gap: 12px;
+  align-items: baseline;
+  justify-content: space-between;
+}
+
+.cv-item-title {
+  font-size: 10.5pt;
+  font-weight: 700;
+}
+
+.cv-item-role {
+  font-size: 9.5pt;
+  font-style: italic;
+  color: var(--cv-muted);
+}
+
+.cv-date {
+  flex: 0 0 auto;
+  font-size: 9.5pt;
+  font-weight: 700;
+  color: var(--cv-muted);
+  white-space: nowrap;
+}
+
+.cv-tech {
+  margin: 2px 0 3px;
+  font-size: 9.5pt;
+  color: var(--cv-muted);
+}
+
+.cv-tech strong { color: var(--cv-text); }
+
+.cv-links {
+  margin-top: 2px;
+  font-size: 9pt;
+  color: var(--cv-muted);
+  word-break: break-word;
+}
+
+.cv-links a {
+  color: var(--cv-accent);
+  text-decoration: none;
+}
+
+/* Habilidades por categoría (líneas de texto plano, formato ATS) */
+.cv-skill {
+  margin-bottom: 3px;
+  font-size: 10pt;
+}
+
+.cv-skill strong {
+  color: var(--cv-text);
+}
+
+.cv-skill span { color: var(--cv-muted); }
+
+/* Educación */
+.cv-item-title + .cv-org {
+  font-size: 9.5pt;
+  color: var(--cv-muted);
+}
+
+.cv-org { margin-top: 1px; }
+
+/* Nota al pie del documento (opcional) */
+.cv-note {
+  margin-top: 12px;
+  padding-top: 6px;
+  border-top: 1px solid var(--cv-rule);
+  font-size: 8.5pt;
+  color: var(--cv-muted);
+}
+
+/* --------------------------------------------------------------------------
+   Impresión: una columna, texto seleccionable, sin color de fondo
+   -------------------------------------------------------------------------- */
+
+@media print {
+  @page {
+    size: A4;
+    margin: 10mm 11mm;
+  }
+
+  body {
+    background: #fff;
+    font-size: 9.5pt;
+    line-height: 1.27;
+    -webkit-print-color-adjust: exact;
+    print-color-adjust: exact;
+  }
+
+  .cv-toolbar { display: none !important; }
+
+  .cv-sheet {
+    width: auto;
+    min-height: 0;
+    margin: 0;
+    padding: 0;
+    box-shadow: none;
+  }
+
+  .cv-header { padding-bottom: 6px; }
+
+  .cv-name { font-size: 17pt; }
+
+  .cv-headline { font-size: 10pt; }
+
+  .cv-contact { font-size: 9pt; margin-top: 4px; }
+
+  .cv-section { margin-top: 7px; }
+
+  .cv-section-title {
+    margin-bottom: 4px;
+    padding-bottom: 2px;
+    font-size: 9.8pt;
+  }
+
+  .cv-text { font-size: 9.3pt; }
+
+  .cv-item { margin-bottom: 6px; }
+
+  .cv-item-title { font-size: 9.9pt; }
+
+  .cv-item-role,
+  .cv-org,
+  .cv-tech,
+  .cv-date { font-size: 9pt; }
+
+  .cv-links { font-size: 8.5pt; }
+
+  .cv-skill { margin-bottom: 1.5px; font-size: 9.3pt; }
+
+  .cv-item,
+  .cv-skill,
+  .cv-header {
+    break-inside: avoid;
+  }
+
+  .cv-item-head,
+  .cv-list li {
+    break-after: avoid;
+  }
+
+  h2, h3 { break-after: avoid; }
+
+  .cv-list li { font-size: 9.2pt; margin-bottom: 1px; }
+
+  .cv-list-compact li { font-size: 9.2pt; margin-bottom: 1px; }
+}
+
+@media (max-width: 800px) {
+  .cv-sheet {
+    width: 100%;
+    margin: 0;
+    padding: 22px 18px;
+    box-shadow: none;
+  }
+
+  .cv-item-head {
+    flex-direction: column;
+    gap: 2px;
+  }
+}

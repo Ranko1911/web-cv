@@ -1,133 +1,123 @@
 document.addEventListener('DOMContentLoaded', () => {
-  // 1. Menú Hamburguesa Móvil
+  // 1. Menú hamburguesa móvil (accesible: aria-expanded, cierre con Escape o clic fuera)
   const menuToggle = document.getElementById('menu-toggle');
   const navLinks = document.getElementById('nav-links');
   const menuIcon = menuToggle ? menuToggle.querySelector('i') : null;
 
+  const setMenu = (open) => {
+    if (!navLinks) return;
+    navLinks.classList.toggle('active', open);
+    if (menuToggle) menuToggle.setAttribute('aria-expanded', String(open));
+    if (menuIcon) {
+      menuIcon.classList.toggle('fa-bars', !open);
+      menuIcon.classList.toggle('fa-xmark', open);
+    }
+  };
+
   if (menuToggle && navLinks) {
-    menuToggle.addEventListener('click', () => {
-      navLinks.classList.toggle('active');
-      if (menuIcon) {
-        if (navLinks.classList.contains('active')) {
-          menuIcon.classList.remove('fa-bars');
-          menuIcon.classList.add('fa-xmark');
-        } else {
-          menuIcon.classList.remove('fa-xmark');
-          menuIcon.classList.add('fa-bars');
-        }
-      }
+    menuToggle.setAttribute('aria-expanded', 'false');
+    menuToggle.addEventListener('click', () => setMenu(!navLinks.classList.contains('active')));
+
+    navLinks.querySelectorAll('.nav-link').forEach(link => {
+      link.addEventListener('click', () => setMenu(false));
     });
 
-    document.querySelectorAll('.nav-link').forEach(link => {
-      link.addEventListener('click', () => {
-        navLinks.classList.remove('active');
-        if (menuIcon) {
-          menuIcon.classList.remove('fa-xmark');
-          menuIcon.classList.add('fa-bars');
-        }
-      });
+    document.addEventListener('keydown', (e) => {
+      if (e.key === 'Escape') setMenu(false);
+    });
+
+    document.addEventListener('click', (e) => {
+      if (!navLinks.classList.contains('active')) return;
+      if (!navLinks.contains(e.target) && !menuToggle.contains(e.target)) setMenu(false);
     });
   }
 
-  // 2. Cambio de estilo del Header al hacer Scroll (Optimizado con pasivo y cambio solo de estado)
+  // 2. Header: estado al hacer scroll + barra de progreso de lectura
   const header = document.getElementById('header');
-  let isScrolled = false;
+  const progressBar = document.getElementById('scroll-progress');
+  let ticking = false;
+
+  const onScroll = () => {
+    const y = window.scrollY;
+    if (header) header.classList.toggle('scrolled', y > 12);
+
+    if (progressBar) {
+      const scrollable = document.documentElement.scrollHeight - window.innerHeight;
+      const ratio = scrollable > 0 ? Math.min(y / scrollable, 1) : 0;
+      progressBar.style.width = `${(ratio * 100).toFixed(2)}%`;
+    }
+
+    ticking = false;
+  };
 
   window.addEventListener('scroll', () => {
-    const shouldBeScrolled = window.scrollY > 40;
-    if (shouldBeScrolled !== isScrolled) {
-      isScrolled = shouldBeScrolled;
-      if (header) {
-        header.classList.toggle('scrolled', isScrolled);
-      }
-    }
+    if (ticking) return;
+    ticking = true;
+    window.requestAnimationFrame(onScroll);
   }, { passive: true });
 
-  // 3. ScrollSpy: Resaltar enlace activo según la sección visible (Optimizado)
+  onScroll();
+
+  // 3. ScrollSpy: resalta la sección visible en la navegación
   const sections = document.querySelectorAll('section[id]');
   const allNavLinks = document.querySelectorAll('.nav-link');
 
-  const observerOptions = {
-    root: null,
-    rootMargin: '-20% 0px -60% 0px',
-    threshold: 0
-  };
-
-  const observer = new IntersectionObserver((entries) => {
-    entries.forEach(entry => {
-      if (entry.isIntersecting) {
+  if (sections.length && allNavLinks.length && 'IntersectionObserver' in window) {
+    const observer = new IntersectionObserver((entries) => {
+      entries.forEach(entry => {
+        if (!entry.isIntersecting) return;
         const id = entry.target.getAttribute('id');
         allNavLinks.forEach(link => {
-          if (link.getAttribute('href') === `#${id}`) {
-            link.classList.add('active');
-          } else {
-            link.classList.remove('active');
-          }
+          link.classList.toggle('active', link.getAttribute('href') === `#${id}`);
         });
-      }
-    });
-  }, observerOptions);
+      });
+    }, { rootMargin: '-25% 0px -60% 0px', threshold: 0 });
 
-  sections.forEach(section => observer.observe(section));
+    sections.forEach(section => observer.observe(section));
+  }
 
-  // 4. Copiar Email al Portapapeles
+  // 4. Copiar email al portapapeles
   const copyBtn = document.getElementById('copy-email-btn');
   const copyText = document.getElementById('copy-text');
-  const emailToCopy = 'ancorgc01@gmail.com';
 
   if (copyBtn && copyText) {
-    copyBtn.addEventListener('click', () => {
-      navigator.clipboard.writeText(emailToCopy).then(() => {
+    const emailToCopy = copyBtn.dataset.email || '';
+
+    copyBtn.addEventListener('click', async () => {
+      try {
+        await navigator.clipboard.writeText(emailToCopy);
+
         const originalText = copyText.textContent;
         const icon = copyBtn.querySelector('i');
-        
+
         copyText.textContent = '¡Copiado!';
-        if (icon) {
-          icon.className = 'fas fa-check';
-        }
-        copyBtn.style.borderColor = '#38bdf8';
-        copyBtn.style.color = '#38bdf8';
+        copyBtn.classList.add('is-copied');
+        if (icon) icon.className = 'fas fa-check';
 
         setTimeout(() => {
           copyText.textContent = originalText;
-          if (icon) {
-            icon.className = 'fas fa-copy';
-          }
-          copyBtn.style.borderColor = '';
-          copyBtn.style.color = '';
+          copyBtn.classList.remove('is-copied');
+          if (icon) icon.className = 'fas fa-copy';
         }, 2000);
-      }).catch(err => {
+      } catch (err) {
         console.error('Error al copiar el email:', err);
-      });
+        copyText.textContent = 'No se pudo copiar';
+      }
     });
   }
 
-  // 5. Spotlight Cursor Effect Optimizado (Caché de posición y requestAnimationFrame)
-  const spotlightCards = document.querySelectorAll('.project-card, .skill-card, .about-card, .contact-card, .timeline-content');
-  spotlightCards.forEach(card => {
-    let rect = null;
-    let rafId = null;
+  // 5. Descargar CV en PDF
+  // Abre cv.html (documento ATS de una columna) y lanza el diálogo de impresión.
+  // Si el navegador bloquea la apertura automática, el usuario puede usar "Descargar como PDF".
+  const downloadBtn = document.getElementById('download-cv');
 
-    card.addEventListener('mouseenter', () => {
-      rect = card.getBoundingClientRect();
+  if (downloadBtn) {
+    downloadBtn.addEventListener('click', () => {
+      const cvWindow = window.open('cv.html?print=1', '_blank');
+
+      if (!cvWindow) {
+        window.location.href = 'cv.html?print=1';
+      }
     });
-
-    window.addEventListener('resize', () => {
-      rect = null;
-    }, { passive: true });
-
-    card.addEventListener('mousemove', (e) => {
-      if (!rect) rect = card.getBoundingClientRect();
-      const x = e.clientX - rect.left;
-      const y = e.clientY - rect.top;
-
-      if (rafId) cancelAnimationFrame(rafId);
-      rafId = requestAnimationFrame(() => {
-        card.style.setProperty('--mouse-x', `${x}px`);
-        card.style.setProperty('--mouse-y', `${y}px`);
-      });
-    }, { passive: true });
-  });
+  }
 });
-
-

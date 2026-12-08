@@ -4,20 +4,20 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Ancor González Carballo | Ingeniero Informático | Desarrollador Web | Máster en IA</title>
-  <meta name="description" content="Portfolio profesional de Ancor González Carballo, Ingeniero Informático | Desarrollador Web | Máster en IA.">
-  <meta name="keywords" content="Ancor González, Ingeniero Informatico, Desarrollador Web, IA, Node.js, Angular, Python, Unity, Portfolio, CV">
+  <title>Ancor González Carballo | Ingeniero Informático | Desarrollador Full-Stack | Máster en Inteligencia Artificial</title>
+  <meta name="description" content="Portfolio profesional de Ancor González Carballo, Ingeniero Informático | Desarrollador Full-Stack | Máster en Inteligencia Artificial.">
+  <meta name="keywords" content="Ancor González, Ingeniero Informatico, Desarrollador Full-Stack, Inteligencia Artificial, NLP, LLM, Python, FastAPI, Node.js, TypeScript, Angular, Next.js, .NET, Unity, Portfolio, CV">
   <meta name="author" content="Ancor González Carballo">
 
   <!-- Open Graph / LinkedIn / Facebook -->
   <meta property="og:type" content="website">
-  <meta property="og:title" content="Ancor González Carballo | Ingeniero Informático">
-  <meta property="og:description" content="Ingeniero Informático | Desarrollador Web | Máster en IA. Explora mis proyectos en IA, web y videojuegos.">
+  <meta property="og:title" content="Ancor González Carballo | Ingeniero Informático | Desarrollador Full-Stack | Máster en Inteligencia Artificial">
+  <meta property="og:description" content="Ingeniero Informático | Desarrollador Full-Stack | Máster en Inteligencia Artificial. Explora mis proyectos en IA, desarrollo web full-stack y automatización.">
 
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link rel="preconnect" href="https://cdnjs.cloudflare.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700&family=Roboto:wght@400;500;700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Outfit:wght@500;600;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
   <link rel="stylesheet" href="styles.css">
 </head>
@@ -25,6 +25,7 @@
 <body>
   <!-- Navbar -->
   <header id="header">
+    <div class="scroll-progress" id="scroll-progress" aria-hidden="true"></div>
     <nav class="nav-container">
       <a href="#inicio" class="nav-logo">AG.</a>
       <button id="menu-toggle" class="menu-toggle" aria-label="Abrir menú de navegación">
@@ -38,6 +39,10 @@
         <li><a href="#proyectos" class="nav-link">Proyectos</a></li>
         <li><a href="#contacto" class="nav-link">Contacto</a></li>
       </ul>
+      <button id="download-cv" class="btn-nav" type="button" title="Guardar el CV en PDF">
+        <i class="fas fa-file-arrow-down"></i> Descargar CV
+      </button>
+      <a href="cv.html" class="btn-nav btn-nav-cv" title="Ver el CV en el navegador">Ver CV</a>
     </nav>
   </header>
 
@@ -45,35 +50,95 @@
     <!-- Hero -->
     <section id="inicio" class="hero">
       <div class="hero-content">
-        <span class="hero-subtitle">Bienvenido a mi portfolio</span>
-        <h1>Hola, soy <span class="highlight">Ancor González</span></h1>
-        <p class="hero-tagline">Ingeniero Informático | Desarrollador Web | Máster en IA</p>
+        <span class="hero-subtitle">Portfolio profesional</span>
+        <h1><span class="highlight">Ancor González</span></h1>
+        <p class="hero-tagline">Ingeniero Informático | Desarrollador Full-Stack | Máster en Inteligencia Artificial</p>
         <div class="hero-buttons">
           <a href="#contacto" class="btn"><i class="fas fa-paper-plane"></i> Contáctame</a>
-          <a href="#proyectos" class="btn btn-outline"><i class="fas fa-code"></i> Ver Proyectos</a>
+          <a href="#proyectos" class="btn btn-outline"><i class="fas fa-code"></i> Ver proyectos</a>
+        </div>
+        <div class="hero-links">
+          <a href="https://www.linkedin.com/in/ancor-gonzalez-carballo/" target="_blank" rel="noopener"><i class="fab fa-linkedin"></i> LinkedIn</a>
+          <a href="https://github.com/Ranko1911" target="_blank" rel="noopener"><i class="fab fa-github"></i> GitHub</a>
+          <a href="mailto:ancorgc01@gmail.com"><i class="fas fa-envelope"></i> ancorgc01@gmail.com</a>
         </div>
       </div>
+
+      <aside class="hero-card" aria-label="Resumen del perfil">
+        <div class="hero-card-head">
+          <span class="hero-avatar" aria-hidden="true">AG</span>
+          <div>
+            <p class="hero-card-name">Ancor González Carballo</p>
+            <p class="hero-card-role">Ingeniero Informático · Inteligencia Artificial</p>
+          </div>
+        </div>
+
+        <dl class="hero-facts">
+          <div class="hero-fact">
+            <dt>Formación</dt>
+            <dd>Máster en Inteligencia Artificial (UNIR) y Grado en Ingeniería Informática (ULL)</dd>
+          </div>
+          <div class="hero-fact">
+            <dt>Especialidad</dt>
+            <dd>IA aplicada, NLP y desarrollo de software full-stack</dd>
+          </div>
+          <div class="hero-fact">
+            <dt>Stack principal</dt>
+            <dd>TypeScript, Python, Node.js, .NET, SQL y Linux</dd>
+          </div>
+          <div class="hero-fact">
+            <dt>Foco actual</dt>
+            <dd>LLM locales, RAG, agentes y automatización de procesos</dd>
+          </div>
+        </dl>
+
+        <p class="hero-card-foot">
+          <span class="status-dot" aria-hidden="true"></span>
+          Portfolio y CV actualizados en 2026
+        </p>
+      </aside>
     </section>
 
     <!-- Sobre mí -->
     <section id="sobre-mi" class="section">
-      <h2>Sobre mí</h2>
+      <div class="section-head">
+        <span class="section-num">01</span>
+        <div>
+          <h2>Sobre mí</h2>
+          <p>Quién soy y en qué trabajo.</p>
+        </div>
+      </div>
       <div class="about-card">
-        <p>Soy un apasionado de la tecnología, el desarrollo software y el análisis de datos. Graduado en Ingeniería Informática y actualmente cursando el Máster en Inteligencia Artificial. Me especializo en crear soluciones web elegantes, eficientes e intuitivas, combinando sólidos conocimientos de arquitectura backend y frontend con las últimas innovaciones en IA y procesamiento de datos.</p>
+        <p>Soy Ingeniero Informático y Máster Universitario en Inteligencia Artificial. Me apasiona el desarrollo de software, la IA aplicada y el análisis de datos, y me especializo en construir productos digitales de extremo a extremo: frontend, backend, modelos y despliegue. Combino stacks modernos (TypeScript, Node.js, Angular, Next.js, Python, FastAPI y .NET) con IA generativa y NLP (LLMs locales, RAG, extracción de entidades y priorización asistida). En mi Trabajo Fin de Máster diseñé un motor de priorización de incidentes para emergencias con NLP y LLM local, y en DocuExtract AI un producto micro-SaaS B2B de extracción documental con visión por computador.</p>
       </div>
     </section>
 
     <!-- Estudios -->
     <section id="estudios" class="section">
-      <h2>Estudios y Certificaciones</h2>
+      <div class="section-head">
+        <span class="section-num">02</span>
+        <div>
+          <h2>Estudios y Certificaciones</h2>
+          <p>Formación académica, Trabajo Fin de Máster y certificaciones.</p>
+        </div>
+      </div>
       <div class="timeline">
         <div class="timeline-item">
           <div class="timeline-dot"><i class="fas fa-brain"></i></div>
           <div class="timeline-content">
-            <span class="year">2025 - Actualidad</span>
-            <h3>Máster en Inteligencia Artificial</h3>
+            <span class="year">2025 - 2026</span>
+            <h3>Máster Universitario en Inteligencia Artificial</h3>
             <p class="institution">UNIR (Universidad Internacional de La Rioja)</p>
-            <p class="details">Especialidad en Tratamiento y Análisis de Datos.</p>
+            <p class="details">Especialidad en Tratamiento y Análisis de Datos. Plan: PLN, agentes autónomos, planificación automática, visión artificial y aprendizaje profundo.</p>
+          </div>
+        </div>
+        <div class="timeline-item">
+          <div class="timeline-dot"><i class="fas fa-project-diagram"></i></div>
+          <div class="timeline-content">
+            <span class="year">2026</span>
+            <h3>Trabajo Fin de Máster (TFM): Motor de priorización de incidentes</h3>
+            <p class="institution">UNIR (proyecto grupal, grupo 188)</p>
+            <p class="details">Motor que extrae señales del texto de un incidente, las puntúa con un motor de reglas (RuleFit) y valida la priorización con un LLM local (Llama 3.1 vía Ollama) y RAG sobre normativa, manteniendo al operador humano en el bucle. Responsable de la capa NLP (extractor determinista de señales, contrato de features y tests de latencia y anti-fuga) y de la consola de operador en Streamlit.</p>
           </div>
         </div>
         <div class="timeline-item">
@@ -82,7 +147,7 @@
             <span class="year">2019 - 2025</span>
             <h3>Grado en Ingeniería Informática</h3>
             <p class="institution">Universidad de La Laguna (ULL)</p>
-            <p class="details">Formación integral en desarrollo de software, algoritmos, bases de datos y sistemas.</p>
+            <p class="details">Formación integral en desarrollo de software, algoritmos, bases de datos y sistemas. TFG: plataforma web de gestión y visualización de centros educativos, culturales y deportivos con mapas interactivos.</p>
           </div>
         </div>
         <div class="timeline-item">
@@ -108,8 +173,31 @@
 
     <!-- Habilidades -->
     <section id="habilidades" class="section">
-      <h2>Habilidades Técnicas</h2>
+      <div class="section-head">
+        <span class="section-num">03</span>
+        <div>
+          <h2>Habilidades Técnicas</h2>
+          <p>Stack y herramientas de uso habitual en cada área.</p>
+        </div>
+      </div>
       <div class="skills-grid">
+        <div class="skill-card">
+          <div class="skill-header">
+            <i class="fas fa-brain"></i>
+            <h3>IA, NLP &amp; Datos</h3>
+          </div>
+          <div class="skill-tags">
+            <span class="tag">Python</span>
+            <span class="tag">FastAPI</span>
+            <span class="tag">Flask</span>
+            <span class="tag">LLMs locales (Ollama)</span>
+            <span class="tag">RAG</span>
+            <span class="tag">NLP / extracción de entidades</span>
+            <span class="tag">Machine Learning (RuleFit)</span>
+            <span class="tag">Tratamiento de Datos</span>
+            <span class="tag">Análisis Estadístico</span>
+          </div>
+        </div>
         <div class="skill-card">
           <div class="skill-header">
             <i class="fas fa-layer-group"></i>
@@ -117,36 +205,44 @@
           </div>
           <div class="skill-tags">
             <span class="tag">JavaScript (ES6+)</span>
+            <span class="tag">TypeScript</span>
             <span class="tag">Node.js</span>
+            <span class="tag">Express</span>
             <span class="tag">Angular</span>
-            <span class="tag">MongoDB</span>
+            <span class="tag">Next.js / React</span>
             <span class="tag">HTML5 / CSS3</span>
+            <span class="tag">Tailwind CSS</span>
             <span class="tag">REST APIs</span>
+            <span class="tag">MongoDB / Mongoose</span>
+            <span class="tag">PostgreSQL / Supabase</span>
           </div>
         </div>
         <div class="skill-card">
           <div class="skill-header">
-            <i class="fas fa-robot"></i>
-            <h3>Inteligencia Artificial &amp; Datos</h3>
+            <i class="fas fa-terminal"></i>
+            <h3>DevOps, Calidad &amp; Herramientas</h3>
           </div>
           <div class="skill-tags">
-            <span class="tag">Python</span>
-            <span class="tag">Tratamiento de Datos</span>
-            <span class="tag">Machine Learning</span>
-            <span class="tag">Análisis Estadístico</span>
+            <span class="tag">Git / GitHub</span>
+            <span class="tag">GitHub Actions</span>
+            <span class="tag">Docker</span>
+            <span class="tag">pytest / ruff</span>
+            <span class="tag">.NET 8 / WinForms</span>
+            <span class="tag">PowerShell</span>
+            <span class="tag">Linux / Terminal</span>
+            <span class="tag">LaTeX</span>
           </div>
         </div>
         <div class="skill-card">
           <div class="skill-header">
-            <i class="fas fa-tools"></i>
-            <h3>Videojuegos &amp; Herramientas</h3>
+            <i class="fas fa-gamepad"></i>
+            <h3>Videojuegos &amp; Game Dev</h3>
           </div>
           <div class="skill-tags">
             <span class="tag">Unity 2D / 3D</span>
             <span class="tag">C#</span>
-            <span class="tag">Git / GitHub</span>
-            <span class="tag">PowerShell</span>
-            <span class="tag">Linux / Terminal</span>
+            <span class="tag">HTML5 Canvas</span>
+            <span class="tag">Game Design</span>
           </div>
         </div>
       </div>
@@ -154,39 +250,137 @@
 
     <!-- Proyectos -->
     <section id="proyectos" class="section">
-      <h2>Proyectos Destacados</h2>
+      <div class="section-head">
+        <span class="section-num">04</span>
+        <div>
+          <h2>Proyectos Destacados</h2>
+          <p>Software, productos propios y proyectos grupales.</p>
+        </div>
+      </div>
       <div class="projects-container">
         <div class="project-card">
           <div class="project-header">
-            <h3>DnD Builds</h3>
-            <p>Compendio de personajes y builds optimizadas para D&amp;D 5e y 2024 (5.5e), analizadas por el Archivero del Multiverso. Incluye rankings de rendimiento, cálculo de DPR/EHP y herramientas de comparación.</p>
+            <span class="project-badge"><i class="fas fa-star"></i> Destacado</span>
+            <h3>TFM UNIR - Motor de priorización de incidentes (112 CyL)</h3>
+            <p>Trabajo Fin de Máster en equipo: sistema que extrae señales del texto de un incidente, las puntúa con un motor de reglas y valida la priorización con un LLM local (Llama 3.1 vía Ollama) y RAG sobre normativa, con flujo Human-in-the-Loop. Mi contribución: capa de NLP (extractor determinista de señales, contrato de features y tests de latencia y anti-fuga) y consola de operador en Streamlit sobre FastAPI.</p>
           </div>
           <div class="project-meta">
             <div class="project-tech">
-              <span class="tech-tag">Astro</span>
-              <span class="tech-tag">TypeScript</span>
-              <span class="tech-tag">HTML5/CSS3</span>
+              <span class="tech-tag">Python</span>
+              <span class="tech-tag">FastAPI</span>
+              <span class="tech-tag">Streamlit</span>
+              <span class="tech-tag">LLM Local (Ollama)</span>
+              <span class="tech-tag">RAG</span>
+              <span class="tech-tag">Pydantic</span>
+              <span class="tech-tag">pytest</span>
             </div>
             <div class="project-links">
-              <a href="https://ranko1911.github.io/DnD-Builds/" target="_blank" rel="noopener" class="btn-project">
-                <i class="fas fa-external-link-alt"></i> Demo Web
-              </a>
-              <a href="https://github.com/Ranko1911/DnD-Builds" target="_blank" rel="noopener" class="btn-project btn-github">
-                <i class="fab fa-github"></i> Código
+              <a href="https://github.com/tactical-mind/tfe_muia_unir_188" target="_blank" rel="noopener" class="btn-project btn-github">
+                <i class="fab fa-github"></i> Repositorio
               </a>
             </div>
           </div>
         </div>
         <div class="project-card">
           <div class="project-header">
-            <h3>TFG - Portal Virtual</h3>
-            <p>Plataforma web para la gestión y visualización de centros educativos, culturales y deportivos en las Islas Canarias. Combina un backend en Node.js/MongoDB con frontend en Angular, ofreciendo mapas interactivos y autenticación segura.</p>
+            <span class="project-badge"><i class="fas fa-star"></i> Destacado</span>
+            <h3>DocuExtract AI - Micro-SaaS B2B de extracción documental</h3>
+            <p>Plataforma comercial que extrae datos estructurados de facturas, albaranes, presupuestos y recibos mediante IA multimodal (Gemini 2.0 Flash y GPT-4o) con motor OCR local de contingencia. Incluye procesamiento por lotes de PDFs de más de 1.800 páginas, suscripciones con Stripe, API para desarrolladores, captura de leads y auditoría de cumplimiento RGPD y EU AI Act.</p>
+          </div>
+          <div class="project-meta">
+            <div class="project-tech">
+              <span class="tech-tag">Next.js 16</span>
+              <span class="tech-tag">React 19</span>
+              <span class="tech-tag">TypeScript</span>
+              <span class="tech-tag">Tailwind CSS</span>
+              <span class="tech-tag">Gemini 2.0 Flash</span>
+              <span class="tech-tag">GPT-4o</span>
+              <span class="tech-tag">Supabase</span>
+              <span class="tech-tag">Stripe</span>
+            </div>
+            <div class="project-links">
+              <a href="https://github.com/Ranko1911/Micro-SaaS-B2B-DocuExtract-AI" target="_blank" rel="noopener" class="btn-project btn-github">
+                <i class="fab fa-github"></i> Repositorio
+              </a>
+            </div>
+          </div>
+        </div>
+        <div class="project-card">
+          <div class="project-header">
+            <span class="project-badge"><i class="fas fa-star"></i> Destacado</span>
+            <h3>FlowNexion Leads - Sales Intelligence Engine</h3>
+            <p>Motor de inteligencia comercial B2B que detecta oportunidades de venta en tiempo real a partir de señales públicas (BORME, licitaciones y prensa), califica cada lead con un LLM (Groq / Llama 3.3) y genera el mensaje de apertura personalizado. Pipeline de seis etapas con arquitectura por capas (blueprints, servicios y repositorios), CRM, control de cuotas por usuario y despliegue en Railway.</p>
+          </div>
+          <div class="project-meta">
+            <div class="project-tech">
+              <span class="tech-tag">Python</span>
+              <span class="tech-tag">Flask</span>
+              <span class="tech-tag">React / Vite</span>
+              <span class="tech-tag">Tailwind CSS</span>
+              <span class="tech-tag">Groq / Llama 3.3</span>
+              <span class="tech-tag">Supabase</span>
+              <span class="tech-tag">Railway</span>
+            </div>
+            <div class="project-links">
+              <a href="https://github.com/Ranko1911/Leads" target="_blank" rel="noopener" class="btn-project btn-github">
+                <i class="fab fa-github"></i> Repositorio
+              </a>
+            </div>
+          </div>
+        </div>
+        <div class="project-card">
+          <div class="project-header">
+            
+            <h3>Instalador corporativo para Windows</h3>
+            <p>Aplicación de escritorio tipo Ninite que despliega software en un equipo en un clic, con perfiles por departamento, instalación silenciosa (MSI, NSIS, Inno, WiX), autodetección de programas ya instalados, resolución de dependencias y CLI para GPO, Intune o PDQ. GUI en WinForms y publicación self-contained en un único .exe, con tests automatizados y CI.</p>
+          </div>
+          <div class="project-meta">
+            <div class="project-tech">
+              <span class="tech-tag">.NET 8</span>
+              <span class="tech-tag">C#</span>
+              <span class="tech-tag">WinForms</span>
+              <span class="tech-tag">PowerShell</span>
+              <span class="tech-tag">GitHub Actions</span>
+            </div>
+            <div class="project-links">
+              <a href="https://github.com/Ranko1911/instalador" target="_blank" rel="noopener" class="btn-project btn-github">
+                <i class="fab fa-github"></i> Repositorio
+              </a>
+            </div>
+          </div>
+        </div>
+        <div class="project-card">
+          <div class="project-header">
+            
+            <h3>Web Auditor Pro</h3>
+            <p>Herramienta de auditoría técnica de webs con motor híbrido determinista que evalúa diez dimensiones (OWASP, Core Web Vitals, SEO, WCAG 2.2 AA, RGPD, responsive, red e infraestructura) y distingue hallazgos medidos de inferidos. Genera informes HTML autocontenidos con scorecard y hoja de ruta priorizada, exportables a JSON, CSV, Markdown y SARIF, con comparación entre auditorías y protección anti-SSRF.</p>
+          </div>
+          <div class="project-meta">
+            <div class="project-tech">
+              <span class="tech-tag">Python</span>
+              <span class="tech-tag">Flask</span>
+              <span class="tech-tag">OWASP</span>
+              <span class="tech-tag">WCAG 2.2</span>
+              <span class="tech-tag">SARIF</span>
+              <span class="tech-tag">pytest</span>
+            </div>
+            <div class="project-links">
+            </div>
+          </div>
+        </div>
+        <div class="project-card">
+          <div class="project-header">
+            
+            <h3>TFG - Portal Virtual de Centros</h3>
+            <p>Plataforma web (TFG de Grado) para la gestión y visualización de centros educativos, culturales y deportivos de Canarias: backend REST en Node.js y MongoDB, frontend Angular con mapas interactivos (Leaflet), formularios CRUD, favoritos, comentarios e importación y exportación de datos GeoJSON.</p>
           </div>
           <div class="project-meta">
             <div class="project-tech">
               <span class="tech-tag">Angular</span>
               <span class="tech-tag">Node.js</span>
               <span class="tech-tag">MongoDB</span>
+              <span class="tech-tag">Leaflet</span>
+              <span class="tech-tag">Bootstrap</span>
             </div>
             <div class="project-links">
               <a href="https://tfg-front-chi.vercel.app/" target="_blank" rel="noopener" class="btn-project">
@@ -200,48 +394,24 @@
         </div>
         <div class="project-card">
           <div class="project-header">
-            <h3>GTA Routine</h3>
-            <p>Herramienta web optimizada para jugadores de GTA Online. Permite realizar un seguimiento de rutinas diarias y actividades grupales para maximizar ganancias, con una interfaz clara y funcional.</p>
+            
+            <h3>Planificación automática con PDDL (UNIR)</h3>
+            <p>Práctica de la asignatura de RPA: modelado y resolución automática de problemas de planificación en PDDL (dominio de rovers de ICAPS 2006) con un planificador solucionador SAT, análisis del coste y las métricas del plan, y ampliación del dominio con tipos de tracción, clases de camino y operador de remolque.</p>
           </div>
           <div class="project-meta">
             <div class="project-tech">
-              <span class="tech-tag">JavaScript</span>
-              <span class="tech-tag">HTML5</span>
-              <span class="tech-tag">CSS3</span>
+              <span class="tech-tag">PDDL</span>
+              <span class="tech-tag">Planificación Automática</span>
+              <span class="tech-tag">Fast Downward</span>
+              <span class="tech-tag">IA Aplicada</span>
             </div>
             <div class="project-links">
-              <a href="https://ranko1911.github.io/gta-routine/" target="_blank" rel="noopener" class="btn-project">
-                <i class="fas fa-external-link-alt"></i> Demo Web
-              </a>
-              <a href="https://github.com/Ranko1911/gta-routine" target="_blank" rel="noopener" class="btn-project btn-github">
-                <i class="fab fa-github"></i> Código
-              </a>
             </div>
           </div>
         </div>
         <div class="project-card">
           <div class="project-header">
-            <h3>FlowNexion Leads</h3>
-            <p>Sistema de inteligencia comercial B2B que detecta oportunidades de venta en tiempo real mediante el análisis de fuentes públicas (BORME, licitaciones, prensa) e Inteligencia Artificial (Groq/Llama-3.3) para generar leads cualificados.</p>
-          </div>
-          <div class="project-meta">
-            <div class="project-tech">
-              <span class="tech-tag">Python</span>
-              <span class="tech-tag">Flask</span>
-              <span class="tech-tag">React</span>
-              <span class="tech-tag">Groq AI</span>
-              <span class="tech-tag">Supabase</span>
-              <span class="tech-tag">Tailwind CSS</span>
-            </div>
-            <div class="project-links">
-              <a href="https://github.com/Ranko1911/Leads" target="_blank" rel="noopener" class="btn-project btn-github">
-                <i class="fab fa-github"></i> Repositorio
-              </a>
-            </div>
-          </div>
-        </div>
-        <div class="project-card">
-          <div class="project-header">
+            
             <h3>Repo Central</h3>
             <p>Script de utilidades en PowerShell diseñado para la automatización y gestión de múltiples repositorios Git. Facilita la limpieza, organización y mantenimiento de submódulos en proyectos complejos.</p>
           </div>
@@ -258,33 +428,18 @@
             </div>
           </div>
         </div>
-        <div class="project-card">
-          <div class="project-header">
-            <h3>Rolling and Falling</h3>
-            <p>Sitio web inmersivo para campañas de rol (D&amp;D). Incluye gestión de grupos de aventureros, lore detallado de 'Terranova' y herramientas para el seguimiento de sesiones y personajes.</p>
-          </div>
-          <div class="project-meta">
-            <div class="project-tech">
-              <span class="tech-tag">HTML5</span>
-              <span class="tech-tag">CSS3</span>
-              <span class="tech-tag">JavaScript</span>
-            </div>
-            <div class="project-links">
-              <a href="https://ranko1911.github.io/Rolling-and-Falling/" target="_blank" rel="noopener" class="btn-project">
-                <i class="fas fa-external-link-alt"></i> Demo Web
-              </a>
-              <a href="https://github.com/Ranko1911/Rolling-and-Falling" target="_blank" rel="noopener" class="btn-project btn-github">
-                <i class="fab fa-github"></i> Código
-              </a>
-            </div>
-          </div>
-        </div>
       </div>
     </section>
 
     <!-- Contacto -->
     <section id="contacto" class="section">
-      <h2>Contacto</h2>
+      <div class="section-head">
+        <span class="section-num">05</span>
+        <div>
+          <h2>Contacto</h2>
+          <p>¿Tienes una oportunidad o un proyecto en mente? Escríbeme.</p>
+        </div>
+      </div>
       <div class="contact-card">
         <p>¿Tienes un proyecto en mente o te gustaría colaborar conmigo?</p>
         
@@ -292,7 +447,7 @@
           <a href="mailto:ancorgc01@gmail.com" class="btn-email">
             <i class="fas fa-envelope"></i> ancorgc01@gmail.com
           </a>
-          <button id="copy-email-btn" class="btn-copy" title="Copiar correo al portapapeles" aria-label="Copiar correo electrónico">
+          <button id="copy-email-btn" class="btn-copy" data-email="ancorgc01@gmail.com" title="Copiar correo al portapapeles" aria-label="Copiar correo electrónico">
             <i class="fas fa-copy"></i> <span id="copy-text">Copiar</span>
           </button>
         </div>
@@ -317,7 +472,10 @@
   </main>
 
   <footer>
-    <p>&copy; 2026 Ancor González Carballo. Desarrollado con dedicación.</p>
+    <div class="footer-inner">
+      <p>&copy; 2026 Ancor González Carballo. Desarrollado con dedicación.</p>
+      <a href="#inicio" class="to-top"><i class="fas fa-arrow-up"></i> Volver arriba</a>
+    </div>
   </footer>
 
   <script src="scripts.js"></script>
